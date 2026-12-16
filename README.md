@@ -10,6 +10,14 @@
 
 <sub>Free · No ads · No account · Your data stays on your phone</sub>
 
+<br /><br />
+
+<img src="screenshots/1-today.png" width="23%" alt="Today" />&nbsp;
+<img src="screenshots/2-progress.png" width="23%" alt="Progress" />&nbsp;
+<img src="screenshots/3-trends.png" width="23%" alt="Weekly trends" />&nbsp;
+<img src="screenshots/4-habits.png" width="23%" alt="Habits" />
+
+
 </div>
 
 ---
