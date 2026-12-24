@@ -8,7 +8,7 @@
 
 وزن اليوم، العادات، المنحنيات والتوقعات في دفتر خاص بك.<br/>كل شيء يبقى على هاتفك.
 
-<a href="https://github.com/mi2odev/weighpoint-download/releases/latest/download/Weighpoint.apk"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D9%84%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-2F9E6B?style=flat-square&logo=android&logoColor=white" alt="تحميل لأندرويد" height="46" /></a>
+<a href="https://github.com/mi2odev/weighpoint-download/releases/latest/download/Weighpoint.apk"><img src="button-ar.png" alt="تحميل لأندرويد" height="46" /></a>
 &nbsp;
 <a href="https://wa.me/213542866839?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20Weighpoint."><img src="https://img.shields.io/badge/WhatsApp-0542_86_68_39-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="واتساب ⁦0542 86 68 39⁩" height="46" /></a>
 
